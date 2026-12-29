@@ -1,0 +1,27 @@
+# Local Terraform state
+*.tfstate
+*.tfstate.*
+
+# Crash logs and saved plans
+crash.log
+crash.*.log
+*.tfplan
+
+# Terraform working directory (installed providers/modules)
+.terraform/
+.terraform.tfstate.lock.info
+
+# CLI config (may contain credentials)
+.terraformrc
+terraform.rc
+
+# Override files that may hold secrets
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Editor/OS noise
+.DS_Store
+.idea/
+.vscode/
