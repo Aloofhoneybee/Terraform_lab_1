@@ -1,3 +1,25 @@
+terraform {
+  backend "s3" {
+    bucket       = "terraform-state-lab-1"
+    key          = "lab-1/terraform.tfstate"
+    region       = "af-south-1"
+    use_lockfile = true
+  }
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "~> 6.0"
+    }
+  }
+}
+
+# Configure the AWS Provider
+provider "aws" {
+  region = "af-south-1"
+}
+
+
+
 data "aws_ami" "amazon_linux" {
   most_recent = true
 
